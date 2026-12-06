@@ -19,3 +19,7 @@ jobs:
           distribution: zulu
       - uses: gradle/actions/setup-gradle@v4
       - run: ./gradlew build --console=plain
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audiofix-build
+          path: build/libs/*.jar
